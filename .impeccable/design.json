@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-03T14:20:00Z",
+  "title": "Design System: Fuel",
+  "extensions": {
+    "colorMeta": {
+      "green": { "displayName": "Fuel Green", "role": "primary" },
+      "surface": { "displayName": "Dark Surface", "role": "surface" },
+      "protein": { "displayName": "Protein Pink", "role": "nutrient" },
+      "carbs": { "displayName": "Carbs Amber", "role": "nutrient" },
+      "fat": { "displayName": "Fat Blue", "role": "nutrient" }
+    },
+    "typographyMeta": { "display-small": { "displayName": "Primary Value", "purpose": "Names and calorie totals; actual Manrope 700." } },
+    "shadows": [],
+    "motion": [{ "name": "destination-crossfade", "value": "180ms", "purpose": "Native tab transition." }],
+    "breakpoints": [{ "name": "navigation-rail", "value": "700dp" }]
+  },
+  "components": [
+    {
+      "name": "Primary Action", "kind": "button", "refersTo": "button-primary",
+      "description": "Panel illustration of the native 54dp action.",
+      "html": "<button class='ds-action'>Log meal</button>",
+      "css": ".ds-action{border:0;border-radius:99px;min-height:54px;padding:12px 30px;background:#75ff63;color:#030908;font:700 14px Manrope,sans-serif}.ds-action:hover{filter:brightness(.93)}.ds-action:focus-visible{outline:2px solid white;outline-offset:3px}"
+    },
+    {
+      "name": "Food Search", "kind": "input", "refersTo": "input",
+      "description": "Panel illustration of the native search field.",
+      "html": "<input class='ds-search' aria-label='Search foods or meals' placeholder='Search foods or meals'>",
+      "css": ".ds-search{background:#0a1214;color:#f5f7f6;border:1px solid #788a92;border-radius:18px;min-height:56px;padding:0 16px;font:500 14px Manrope,sans-serif}.ds-search::placeholder{color:#a4b2b7}.ds-search:focus-visible{outline:2px solid #75ff63;outline-offset:2px}"
+    },
+    {
+      "name": "Bottom Navigation", "kind": "nav", "refersTo": "navigation",
+      "description": "Panel illustration; runtime includes icons, an underline, and a central camera action.",
+      "html": "<nav class='ds-nav'><button aria-current='page'>Home</button><button>Meals</button><button>Progress</button><button>Profile</button></nav>",
+      "css": ".ds-nav{display:flex;gap:8px;min-height:74px;padding:0 10px;align-items:center;background:#0a1214;border:1px solid #26342f;border-radius:99px}.ds-nav button{min-height:48px;background:transparent;border:0;border-radius:12px;color:#a4b2b7;font:600 10px Manrope,sans-serif}.ds-nav button[aria-current]{color:#75ff63}.ds-nav button:hover{background:#101a1d}.ds-nav button:focus-visible{outline:2px solid #75ff63}"
+    },
+    {
+      "name": "Day Filter", "kind": "chip", "refersTo": "day-tab",
+      "description": "Panel illustration of selected day state.",
+      "html": "<div class='ds-days' role='tablist'><button role='tab' aria-selected='false'>Yesterday</button><button role='tab' aria-selected='true'>Today</button><button role='tab' aria-selected='false'>Tomorrow</button></div>",
+      "css": ".ds-days{display:flex;background:#101a1d;border-radius:99px}.ds-days button{border:0;border-radius:99px;min-height:48px;padding:8px 17px;background:transparent;color:#a4b2b7;font:600 11px Manrope,sans-serif}.ds-days button[aria-selected=true]{background:#183e25;color:#75ff63}.ds-days button:hover{filter:brightness(1.15)}.ds-days button:focus-visible{outline:2px solid #75ff63}"
+    },
+    {
+      "name": "Nutrition Surface", "kind": "card", "refersTo": "nutrition-card",
+      "description": "Panel illustration of native outlined nutrition surfaces.",
+      "html": "<article class='ds-card'><span>Protein</span><strong>48 g</strong><div class='ds-track'><i></i></div></article>",
+      "css": ".ds-card{display:grid;gap:9px;padding:18px;border:1px solid #26342f;border-radius:22px;background:#0a1214;color:#f5f7f6;font:500 12px Manrope,sans-serif}.ds-card strong{font:700 20px Manrope,sans-serif}.ds-track{height:6px;background:#202d32;border-radius:99px}.ds-track i{display:block;width:40%;height:100%;border-radius:99px;background:#ff5e7d}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Good food. Good energy.",
+    "overview": "Native Compose nutrition demo with strong typography, a near-black canvas, luminous green actions, colored macros, and warm bundled food photography. HTML snippets are documentation-panel illustrations, not app code.",
+    "keyCharacteristics": ["Near-black surfaces", "Green selection and actions", "Substantial Manrope weights", "Native Android state and navigation"],
+    "rules": [{ "name": "Native source is authoritative", "body": "Use dp/sp and the shared Compose theme. Retain placeholder scope and selected/label semantics.", "section": "typography" }],
+    "dos": ["Preserve destination scroll on Back", "Route logged food by actual meal group", "Use bundled photography"],
+    "donts": ["Do not imply illustrative nutrition is verified medical data", "Do not generalize verified phone results to untested devices"]
+  }
+}
